@@ -278,7 +278,7 @@ jobs:
           tag_name: ${{env.WRT_CONFIG}}-${{env.WRT_INFO}}-${{env.WRT_BRANCH}}-${{env.WRT_DATE}}
           files: ./wrt/upload/*.*
           body: |
-            这是个平台固件包，内含京东云亚瑟、连我NN6000v2设备！
+            这是个平台固件包，内含京东云亚瑟、连我NN6000v2、兆能M2设备！
             请注意选择你需要的设备固件！
             不要问，刷就完事了！
 
